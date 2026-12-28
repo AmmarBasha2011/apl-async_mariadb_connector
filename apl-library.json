@@ -1,0 +1,20 @@
+{
+  "name": "async_mariadb_connector",
+  "package": "async-mariadb-connector",
+  "version": "1.0.0",
+  "title": "مكتبة async_mariadb_connector للغة APL",
+  "description": "مكتبة async_mariadb_connector للغة APL. كلمات عربية للغة APL تلف حزمة async_mariadb_connector.",
+  "entry": "async_mariadb_connector_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "async-mariadb-connector"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "async_mariadb_connector"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-async_mariadb_connector"
+}
