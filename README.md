@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة async_mariadb_connector للغة APL
 
 مكتبة async_mariadb_connector للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `async_mariadb_connector`.
